@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-04",
+  "workspace": "D:\\VinCon\\Day20",
+  "deleted_files_count": 9887,
+  "deleted_bytes": 595877562,
+  "retained": [
+    "README.md",
+    "output/report_day20/bao_cao_day20.md",
+    "output/report_day20/data",
+    "b20_cs/frames",
+    "b20_cs/raw"
+  ],
+  "deleted_groups": [
+    "Môi trường Python .venv và cache",
+    "Công cụ tải, pre-label, import, review và xuất báo cáo",
+    "PDF/HTML và ảnh kiểm tra",
+    "Bản lưu và tệp trung gian đã được thay bằng bằng chứng trong data"
+  ]
+}

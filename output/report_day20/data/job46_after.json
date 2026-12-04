@@ -1,0 +1,5336 @@
+{
+  "version": 0,
+  "tags": [],
+  "shapes": [],
+  "tracks": [
+    {
+      "id": 157,
+      "label_id": 193,
+      "frame": 40,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5178,
+          "type": "polygon",
+          "frame": 40,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            282.0,
+            719.0,
+            420.0,
+            640.0,
+            525.0,
+            566.0,
+            617.0,
+            505.0,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            710.0,
+            510.0,
+            749.0,
+            570.0,
+            840.0,
+            640.0,
+            960.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5179,
+          "type": "polygon",
+          "frame": 41,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            279.75,
+            719.0,
+            417.5,
+            639.0,
+            523.75,
+            566.0,
+            616.25,
+            505.0,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            710.75,
+            510.0,
+            751.25,
+            570.0,
+            843.75,
+            640.0,
+            967.5,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5180,
+          "type": "polygon",
+          "frame": 42,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            277.5,
+            719.0,
+            415.0,
+            638.0,
+            522.5,
+            566.0,
+            615.5,
+            505.0,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            711.5,
+            510.0,
+            753.5,
+            570.0,
+            847.5,
+            640.0,
+            975.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5181,
+          "type": "polygon",
+          "frame": 43,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            275.25,
+            719.0,
+            412.5,
+            637.0,
+            521.25,
+            566.0,
+            614.75,
+            505.0,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            712.25,
+            510.0,
+            755.75,
+            570.0,
+            851.25,
+            640.0,
+            982.5,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5182,
+          "type": "polygon",
+          "frame": 44,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            273.0,
+            719.0,
+            410.0,
+            636.0,
+            520.0,
+            566.0,
+            614.0,
+            505.0,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            713.0,
+            510.0,
+            758.0,
+            570.0,
+            855.0,
+            640.0,
+            990.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5183,
+          "type": "polygon",
+          "frame": 45,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            273.4,
+            719.0,
+            411.2,
+            635.2,
+            520.2,
+            564.6,
+            613.8,
+            504.4,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            713.2,
+            510.0,
+            756.2,
+            570.0,
+            848.6,
+            640.0,
+            979.8,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5184,
+          "type": "polygon",
+          "frame": 46,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            273.8,
+            719.0,
+            412.4,
+            634.4,
+            520.4,
+            563.2,
+            613.6,
+            503.8,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            713.4,
+            510.0,
+            754.4,
+            570.0,
+            842.2,
+            640.0,
+            969.6,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5185,
+          "type": "polygon",
+          "frame": 47,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            274.2,
+            719.0,
+            413.6,
+            633.6,
+            520.6,
+            561.8,
+            613.4,
+            503.2,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            713.6,
+            510.0,
+            752.6,
+            570.0,
+            835.8,
+            640.0,
+            959.4,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5186,
+          "type": "polygon",
+          "frame": 48,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            274.6,
+            719.0,
+            414.8,
+            632.8,
+            520.8,
+            560.4,
+            613.2,
+            502.6,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            713.8,
+            510.0,
+            750.8,
+            570.0,
+            829.4,
+            640.0,
+            949.2,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5187,
+          "type": "polygon",
+          "frame": 49,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            275.0,
+            719.0,
+            416.0,
+            632.0,
+            521.0,
+            559.0,
+            613.0,
+            502.0,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            714.0,
+            510.0,
+            749.0,
+            570.0,
+            823.0,
+            640.0,
+            939.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5188,
+          "type": "polygon",
+          "frame": 50,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            272.2,
+            719.0,
+            414.8,
+            631.8,
+            520.8,
+            558.8,
+            612.4,
+            501.6,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            714.6,
+            509.6,
+            748.8,
+            570.0,
+            823.0,
+            640.0,
+            938.6,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5189,
+          "type": "polygon",
+          "frame": 51,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            269.4,
+            719.0,
+            413.6,
+            631.6,
+            520.6,
+            558.6,
+            611.8,
+            501.2,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            715.2,
+            509.2,
+            748.6,
+            570.0,
+            823.0,
+            640.0,
+            938.2,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5190,
+          "type": "polygon",
+          "frame": 52,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            266.6,
+            719.0,
+            412.4,
+            631.4,
+            520.4,
+            558.4,
+            611.2,
+            500.8,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            715.8,
+            508.8,
+            748.4,
+            570.0,
+            823.0,
+            640.0,
+            937.8,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5191,
+          "type": "polygon",
+          "frame": 53,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            263.8,
+            719.0,
+            411.2,
+            631.2,
+            520.2,
+            558.2,
+            610.6,
+            500.4,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            716.4,
+            508.4,
+            748.2,
+            570.0,
+            823.0,
+            640.0,
+            937.4,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5192,
+          "type": "polygon",
+          "frame": 54,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            261.0,
+            719.0,
+            410.0,
+            631.0,
+            520.0,
+            558.0,
+            610.0,
+            500.0,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            717.0,
+            508.0,
+            748.0,
+            570.0,
+            823.0,
+            640.0,
+            937.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5193,
+          "type": "polygon",
+          "frame": 55,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            258.6,
+            719.0,
+            409.0,
+            630.8,
+            519.6,
+            557.6,
+            609.4,
+            499.4,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            716.8,
+            507.8,
+            747.6,
+            570.0,
+            823.0,
+            640.0,
+            935.6,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5194,
+          "type": "polygon",
+          "frame": 56,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            256.2,
+            719.0,
+            408.0,
+            630.6,
+            519.2,
+            557.2,
+            608.8,
+            498.8,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            716.6,
+            507.6,
+            747.2,
+            570.0,
+            823.0,
+            640.0,
+            934.2,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5195,
+          "type": "polygon",
+          "frame": 57,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            253.8,
+            719.0,
+            407.0,
+            630.4,
+            518.8,
+            556.8,
+            608.2,
+            498.2,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            716.4,
+            507.4,
+            746.8,
+            570.0,
+            823.0,
+            640.0,
+            932.8,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5196,
+          "type": "polygon",
+          "frame": 58,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            251.4,
+            719.0,
+            406.0,
+            630.2,
+            518.4,
+            556.4,
+            607.6,
+            497.6,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            716.2,
+            507.2,
+            746.4,
+            570.0,
+            823.0,
+            640.0,
+            931.4,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5197,
+          "type": "polygon",
+          "frame": 59,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            249.0,
+            719.0,
+            405.0,
+            630.0,
+            518.0,
+            556.0,
+            607.0,
+            497.0,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            716.0,
+            507.0,
+            746.0,
+            570.0,
+            823.0,
+            640.0,
+            930.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5198,
+          "type": "polygon",
+          "frame": 60,
+          "occluded": true,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            249.0,
+            719.0,
+            405.0,
+            630.0,
+            518.0,
+            556.0,
+            607.0,
+            497.0,
+            647.0,
+            489.0,
+            685.0,
+            489.0,
+            716.0,
+            507.0,
+            746.0,
+            570.0,
+            823.0,
+            640.0,
+            930.0,
+            719.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "spec_id": 164,
+          "value": "direct"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 158,
+      "label_id": 196,
+      "frame": 40,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5199,
+          "type": "polyline",
+          "frame": 40,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            282.0,
+            719.0,
+            420.0,
+            640.0,
+            525.0,
+            566.0,
+            617.0,
+            505.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5200,
+          "type": "polyline",
+          "frame": 41,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            279.75,
+            719.0,
+            417.5,
+            639.0,
+            523.75,
+            566.0,
+            616.25,
+            505.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5201,
+          "type": "polyline",
+          "frame": 42,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            277.5,
+            719.0,
+            415.0,
+            638.0,
+            522.5,
+            566.0,
+            615.5,
+            505.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5202,
+          "type": "polyline",
+          "frame": 43,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            275.25,
+            719.0,
+            412.5,
+            637.0,
+            521.25,
+            566.0,
+            614.75,
+            505.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5203,
+          "type": "polyline",
+          "frame": 44,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            273.0,
+            719.0,
+            410.0,
+            636.0,
+            520.0,
+            566.0,
+            614.0,
+            505.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5204,
+          "type": "polyline",
+          "frame": 45,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            273.4,
+            719.0,
+            411.2,
+            635.2,
+            520.2,
+            564.6,
+            613.8,
+            504.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5205,
+          "type": "polyline",
+          "frame": 46,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            273.8,
+            719.0,
+            412.4,
+            634.4,
+            520.4,
+            563.2,
+            613.6,
+            503.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5206,
+          "type": "polyline",
+          "frame": 47,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            274.2,
+            719.0,
+            413.6,
+            633.6,
+            520.6,
+            561.8,
+            613.4,
+            503.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5207,
+          "type": "polyline",
+          "frame": 48,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            274.6,
+            719.0,
+            414.8,
+            632.8,
+            520.8,
+            560.4,
+            613.2,
+            502.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5208,
+          "type": "polyline",
+          "frame": 49,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            275.0,
+            719.0,
+            416.0,
+            632.0,
+            521.0,
+            559.0,
+            613.0,
+            502.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5209,
+          "type": "polyline",
+          "frame": 50,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            272.2,
+            719.0,
+            414.8,
+            631.8,
+            520.8,
+            558.8,
+            612.4,
+            501.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5210,
+          "type": "polyline",
+          "frame": 51,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            269.4,
+            719.0,
+            413.6,
+            631.6,
+            520.6,
+            558.6,
+            611.8,
+            501.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5211,
+          "type": "polyline",
+          "frame": 52,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            266.6,
+            719.0,
+            412.4,
+            631.4,
+            520.4,
+            558.4,
+            611.2,
+            500.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5212,
+          "type": "polyline",
+          "frame": 53,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            263.8,
+            719.0,
+            411.2,
+            631.2,
+            520.2,
+            558.2,
+            610.6,
+            500.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5213,
+          "type": "polyline",
+          "frame": 54,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            261.0,
+            719.0,
+            410.0,
+            631.0,
+            520.0,
+            558.0,
+            610.0,
+            500.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5214,
+          "type": "polyline",
+          "frame": 55,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            258.6,
+            719.0,
+            409.0,
+            630.8,
+            519.6,
+            557.6,
+            609.4,
+            499.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5215,
+          "type": "polyline",
+          "frame": 56,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            256.2,
+            719.0,
+            408.0,
+            630.6,
+            519.2,
+            557.2,
+            608.8,
+            498.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5216,
+          "type": "polyline",
+          "frame": 57,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            253.8,
+            719.0,
+            407.0,
+            630.4,
+            518.8,
+            556.8,
+            608.2,
+            498.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5217,
+          "type": "polyline",
+          "frame": 58,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            251.4,
+            719.0,
+            406.0,
+            630.2,
+            518.4,
+            556.4,
+            607.6,
+            497.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5218,
+          "type": "polyline",
+          "frame": 59,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            249.0,
+            719.0,
+            405.0,
+            630.0,
+            518.0,
+            556.0,
+            607.0,
+            497.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5219,
+          "type": "polyline",
+          "frame": 60,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            249.0,
+            719.0,
+            405.0,
+            630.0,
+            518.0,
+            556.0,
+            607.0,
+            497.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "spec_id": 174,
+          "value": "white"
+        },
+        {
+          "spec_id": 175,
+          "value": "single"
+        },
+        {
+          "spec_id": 172,
+          "value": "L1"
+        },
+        {
+          "spec_id": 173,
+          "value": "solid"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 159,
+      "label_id": 196,
+      "frame": 40,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5220,
+          "type": "polyline",
+          "frame": 40,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            960.0,
+            719.0,
+            840.0,
+            640.0,
+            749.0,
+            570.0,
+            710.0,
+            510.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5221,
+          "type": "polyline",
+          "frame": 41,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            967.5,
+            719.0,
+            843.75,
+            640.0,
+            751.25,
+            570.0,
+            710.75,
+            510.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5222,
+          "type": "polyline",
+          "frame": 42,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            975.0,
+            719.0,
+            847.5,
+            640.0,
+            753.5,
+            570.0,
+            711.5,
+            510.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5223,
+          "type": "polyline",
+          "frame": 43,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            982.5,
+            719.0,
+            851.25,
+            640.0,
+            755.75,
+            570.0,
+            712.25,
+            510.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5224,
+          "type": "polyline",
+          "frame": 44,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            990.0,
+            719.0,
+            855.0,
+            640.0,
+            758.0,
+            570.0,
+            713.0,
+            510.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5225,
+          "type": "polyline",
+          "frame": 45,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            979.8,
+            719.0,
+            848.6,
+            640.0,
+            756.2,
+            570.0,
+            713.2,
+            510.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5226,
+          "type": "polyline",
+          "frame": 46,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            969.6,
+            719.0,
+            842.2,
+            640.0,
+            754.4,
+            570.0,
+            713.4,
+            510.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5227,
+          "type": "polyline",
+          "frame": 47,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            959.4,
+            719.0,
+            835.8,
+            640.0,
+            752.6,
+            570.0,
+            713.6,
+            510.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5228,
+          "type": "polyline",
+          "frame": 48,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            949.2,
+            719.0,
+            829.4,
+            640.0,
+            750.8,
+            570.0,
+            713.8,
+            510.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5229,
+          "type": "polyline",
+          "frame": 49,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            939.0,
+            719.0,
+            823.0,
+            640.0,
+            749.0,
+            570.0,
+            714.0,
+            510.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5230,
+          "type": "polyline",
+          "frame": 50,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            938.6,
+            719.0,
+            823.0,
+            640.0,
+            748.8,
+            570.0,
+            714.6,
+            509.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5231,
+          "type": "polyline",
+          "frame": 51,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            938.2,
+            719.0,
+            823.0,
+            640.0,
+            748.6,
+            570.0,
+            715.2,
+            509.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5232,
+          "type": "polyline",
+          "frame": 52,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            937.8,
+            719.0,
+            823.0,
+            640.0,
+            748.4,
+            570.0,
+            715.8,
+            508.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5233,
+          "type": "polyline",
+          "frame": 53,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            937.4,
+            719.0,
+            823.0,
+            640.0,
+            748.2,
+            570.0,
+            716.4,
+            508.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5234,
+          "type": "polyline",
+          "frame": 54,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            937.0,
+            719.0,
+            823.0,
+            640.0,
+            748.0,
+            570.0,
+            717.0,
+            508.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5235,
+          "type": "polyline",
+          "frame": 55,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            935.6,
+            719.0,
+            823.0,
+            640.0,
+            747.6,
+            570.0,
+            716.8,
+            507.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5236,
+          "type": "polyline",
+          "frame": 56,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            934.2,
+            719.0,
+            823.0,
+            640.0,
+            747.2,
+            570.0,
+            716.6,
+            507.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5237,
+          "type": "polyline",
+          "frame": 57,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            932.8,
+            719.0,
+            823.0,
+            640.0,
+            746.8,
+            570.0,
+            716.4,
+            507.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5238,
+          "type": "polyline",
+          "frame": 58,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            931.4,
+            719.0,
+            823.0,
+            640.0,
+            746.4,
+            570.0,
+            716.2,
+            507.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5239,
+          "type": "polyline",
+          "frame": 59,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            930.0,
+            719.0,
+            823.0,
+            640.0,
+            746.0,
+            570.0,
+            716.0,
+            507.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5240,
+          "type": "polyline",
+          "frame": 60,
+          "occluded": true,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            930.0,
+            719.0,
+            823.0,
+            640.0,
+            746.0,
+            570.0,
+            716.0,
+            507.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "spec_id": 172,
+          "value": "R1"
+        },
+        {
+          "spec_id": 173,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 174,
+          "value": "white"
+        },
+        {
+          "spec_id": 175,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 160,
+      "label_id": 197,
+      "frame": 40,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5241,
+          "type": "polyline",
+          "frame": 40,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            157.0,
+            719.0,
+            326.0,
+            638.0,
+            479.0,
+            562.0,
+            610.0,
+            503.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5242,
+          "type": "polyline",
+          "frame": 41,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            154.5,
+            719.0,
+            325.75,
+            637.0,
+            479.0,
+            561.25,
+            609.0,
+            502.75
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5243,
+          "type": "polyline",
+          "frame": 42,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            152.0,
+            719.0,
+            325.5,
+            636.0,
+            479.0,
+            560.5,
+            608.0,
+            502.5
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5244,
+          "type": "polyline",
+          "frame": 43,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            149.5,
+            719.0,
+            325.25,
+            635.0,
+            479.0,
+            559.75,
+            607.0,
+            502.25
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5245,
+          "type": "polyline",
+          "frame": 44,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            147.0,
+            719.0,
+            325.0,
+            634.0,
+            479.0,
+            559.0,
+            606.0,
+            502.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5246,
+          "type": "polyline",
+          "frame": 45,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            145.0,
+            719.0,
+            324.2,
+            633.4,
+            478.6,
+            558.2,
+            605.8,
+            501.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5247,
+          "type": "polyline",
+          "frame": 46,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            143.0,
+            719.0,
+            323.4,
+            632.8,
+            478.2,
+            557.4,
+            605.6,
+            501.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5248,
+          "type": "polyline",
+          "frame": 47,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            141.0,
+            719.0,
+            322.6,
+            632.2,
+            477.8,
+            556.6,
+            605.4,
+            500.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5249,
+          "type": "polyline",
+          "frame": 48,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            139.0,
+            719.0,
+            321.8,
+            631.6,
+            477.4,
+            555.8,
+            605.2,
+            500.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5250,
+          "type": "polyline",
+          "frame": 49,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            137.0,
+            719.0,
+            321.0,
+            631.0,
+            477.0,
+            555.0,
+            605.0,
+            500.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5251,
+          "type": "polyline",
+          "frame": 50,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            137.4,
+            719.0,
+            321.6,
+            630.4,
+            477.0,
+            554.4,
+            604.2,
+            499.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5252,
+          "type": "polyline",
+          "frame": 51,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            137.8,
+            719.0,
+            322.2,
+            629.8,
+            477.0,
+            553.8,
+            603.4,
+            498.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5253,
+          "type": "polyline",
+          "frame": 52,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            138.2,
+            719.0,
+            322.8,
+            629.2,
+            477.0,
+            553.2,
+            602.6,
+            498.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5254,
+          "type": "polyline",
+          "frame": 53,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            138.6,
+            719.0,
+            323.4,
+            628.6,
+            477.0,
+            552.6,
+            601.8,
+            497.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5255,
+          "type": "polyline",
+          "frame": 54,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            139.0,
+            719.0,
+            324.0,
+            628.0,
+            477.0,
+            552.0,
+            601.0,
+            497.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5256,
+          "type": "polyline",
+          "frame": 55,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            139.0,
+            719.0,
+            324.0,
+            627.8,
+            476.6,
+            551.6,
+            600.4,
+            496.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5257,
+          "type": "polyline",
+          "frame": 56,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            139.0,
+            719.0,
+            324.0,
+            627.6,
+            476.2,
+            551.2,
+            599.8,
+            496.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5258,
+          "type": "polyline",
+          "frame": 57,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            139.0,
+            719.0,
+            324.0,
+            627.4,
+            475.8,
+            550.8,
+            599.2,
+            495.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5259,
+          "type": "polyline",
+          "frame": 58,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            139.0,
+            719.0,
+            324.0,
+            627.2,
+            475.4,
+            550.4,
+            598.6,
+            495.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5260,
+          "type": "polyline",
+          "frame": 59,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            139.0,
+            719.0,
+            324.0,
+            627.0,
+            475.0,
+            550.0,
+            598.0,
+            495.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5261,
+          "type": "polyline",
+          "frame": 60,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            139.0,
+            719.0,
+            324.0,
+            627.0,
+            475.0,
+            550.0,
+            598.0,
+            495.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "elements": []
+    },
+    {
+      "id": 161,
+      "label_id": 197,
+      "frame": 52,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5262,
+          "type": "polyline",
+          "frame": 52,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1279.0,
+            646.0,
+            1210.0,
+            632.0,
+            1170.0,
+            614.0,
+            1167.0,
+            602.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5263,
+          "type": "polyline",
+          "frame": 53,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1279.0,
+            644.0,
+            1203.33,
+            628.0,
+            1150.0,
+            609.33,
+            1133.0,
+            595.33
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5264,
+          "type": "polyline",
+          "frame": 54,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1279.0,
+            642.0,
+            1196.67,
+            624.0,
+            1130.0,
+            604.67,
+            1099.0,
+            588.67
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5265,
+          "type": "polyline",
+          "frame": 55,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1279.0,
+            640.0,
+            1190.0,
+            620.0,
+            1110.0,
+            600.0,
+            1065.0,
+            582.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5266,
+          "type": "polyline",
+          "frame": 56,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1279.0,
+            635.0,
+            1187.5,
+            616.0,
+            1105.0,
+            597.0,
+            1053.75,
+            579.5
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5267,
+          "type": "polyline",
+          "frame": 57,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1279.0,
+            630.0,
+            1185.0,
+            612.0,
+            1100.0,
+            594.0,
+            1042.5,
+            577.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5268,
+          "type": "polyline",
+          "frame": 58,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1279.0,
+            625.0,
+            1182.5,
+            608.0,
+            1095.0,
+            591.0,
+            1031.25,
+            574.5
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5269,
+          "type": "polyline",
+          "frame": 59,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1279.0,
+            620.0,
+            1180.0,
+            604.0,
+            1090.0,
+            588.0,
+            1020.0,
+            572.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5270,
+          "type": "polyline",
+          "frame": 60,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1279.0,
+            620.0,
+            1180.0,
+            604.0,
+            1090.0,
+            588.0,
+            1020.0,
+            572.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "elements": []
+    },
+    {
+      "id": 162,
+      "label_id": 195,
+      "frame": 40,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5271,
+          "type": "rectangle",
+          "frame": 40,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            636.0,
+            462.0,
+            646.0,
+            473.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5272,
+          "type": "rectangle",
+          "frame": 41,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            635.0,
+            461.75,
+            644.88,
+            472.62
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5273,
+          "type": "rectangle",
+          "frame": 42,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            634.0,
+            461.5,
+            643.75,
+            472.25
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5274,
+          "type": "rectangle",
+          "frame": 43,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            633.0,
+            461.25,
+            642.62,
+            471.88
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5275,
+          "type": "rectangle",
+          "frame": 44,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            632.0,
+            461.0,
+            641.5,
+            471.5
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5276,
+          "type": "rectangle",
+          "frame": 45,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            631.0,
+            460.75,
+            640.38,
+            471.12
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5277,
+          "type": "rectangle",
+          "frame": 46,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            630.0,
+            460.5,
+            639.25,
+            470.75
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5278,
+          "type": "rectangle",
+          "frame": 47,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            629.0,
+            460.25,
+            638.12,
+            470.38
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5279,
+          "type": "rectangle",
+          "frame": 48,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            628.0,
+            460.0,
+            637.0,
+            470.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5280,
+          "type": "rectangle",
+          "frame": 49,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            626.33,
+            459.33,
+            635.33,
+            469.33
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5281,
+          "type": "rectangle",
+          "frame": 50,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            624.67,
+            458.67,
+            633.67,
+            468.67
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5282,
+          "type": "rectangle",
+          "frame": 51,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            623.0,
+            458.0,
+            632.0,
+            468.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5283,
+          "type": "rectangle",
+          "frame": 52,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            621.33,
+            457.33,
+            630.33,
+            467.33
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5284,
+          "type": "rectangle",
+          "frame": 53,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            619.67,
+            456.67,
+            628.67,
+            466.67
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5285,
+          "type": "rectangle",
+          "frame": 54,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            618.0,
+            456.0,
+            627.0,
+            466.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5286,
+          "type": "rectangle",
+          "frame": 55,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            616.0,
+            455.6,
+            625.2,
+            466.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5287,
+          "type": "rectangle",
+          "frame": 56,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            614.0,
+            455.2,
+            623.4,
+            466.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5288,
+          "type": "rectangle",
+          "frame": 57,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            612.0,
+            454.8,
+            621.6,
+            466.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5289,
+          "type": "rectangle",
+          "frame": 58,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            610.0,
+            454.4,
+            619.8,
+            466.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5290,
+          "type": "rectangle",
+          "frame": 59,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            608.0,
+            454.0,
+            618.0,
+            466.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5291,
+          "type": "rectangle",
+          "frame": 60,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            608.0,
+            454.0,
+            618.0,
+            466.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "spec_id": 171,
+          "value": "false"
+        },
+        {
+          "spec_id": 169,
+          "value": "prohibitory"
+        },
+        {
+          "spec_id": 170,
+          "value": "front"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 163,
+      "label_id": 195,
+      "frame": 48,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5292,
+          "type": "rectangle",
+          "frame": 48,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            736.0,
+            454.0,
+            748.0,
+            466.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5293,
+          "type": "rectangle",
+          "frame": 49,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            737.0,
+            454.0,
+            748.0,
+            464.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5294,
+          "type": "rectangle",
+          "frame": 50,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            740.55,
+            451.82,
+            753.09,
+            464.73
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5295,
+          "type": "rectangle",
+          "frame": 51,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            740.0,
+            452.0,
+            753.0,
+            465.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5296,
+          "type": "rectangle",
+          "frame": 52,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            743.0,
+            451.0,
+            756.0,
+            464.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5297,
+          "type": "rectangle",
+          "frame": 53,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            744.0,
+            449.0,
+            758.0,
+            466.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5298,
+          "type": "rectangle",
+          "frame": 54,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            747.0,
+            448.0,
+            760.0,
+            463.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5299,
+          "type": "rectangle",
+          "frame": 55,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            749.0,
+            448.0,
+            763.0,
+            461.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5300,
+          "type": "rectangle",
+          "frame": 56,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            752.0,
+            446.0,
+            766.0,
+            462.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5301,
+          "type": "rectangle",
+          "frame": 57,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            756.0,
+            445.0,
+            770.0,
+            460.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5302,
+          "type": "rectangle",
+          "frame": 58,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            758.0,
+            444.0,
+            775.0,
+            462.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5303,
+          "type": "rectangle",
+          "frame": 59,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            761.0,
+            442.0,
+            776.0,
+            459.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5304,
+          "type": "rectangle",
+          "frame": 60,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            761.0,
+            442.0,
+            776.0,
+            459.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "spec_id": 169,
+          "value": "information"
+        },
+        {
+          "spec_id": 170,
+          "value": "front"
+        },
+        {
+          "spec_id": 171,
+          "value": "false"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 164,
+      "label_id": 195,
+      "frame": 40,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5305,
+          "type": "rectangle",
+          "frame": 40,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            988.0,
+            435.0,
+            998.0,
+            451.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5306,
+          "type": "rectangle",
+          "frame": 41,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1014.25,
+            430.62,
+            1025.38,
+            447.38
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5307,
+          "type": "rectangle",
+          "frame": 42,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1040.5,
+            426.25,
+            1052.75,
+            443.75
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5308,
+          "type": "rectangle",
+          "frame": 43,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1066.75,
+            421.88,
+            1080.12,
+            440.12
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5309,
+          "type": "rectangle",
+          "frame": 44,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1093.0,
+            417.5,
+            1107.5,
+            436.5
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5310,
+          "type": "rectangle",
+          "frame": 45,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1119.25,
+            413.12,
+            1134.88,
+            432.88
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5311,
+          "type": "rectangle",
+          "frame": 46,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1145.5,
+            408.75,
+            1162.25,
+            429.25
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5312,
+          "type": "rectangle",
+          "frame": 47,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1171.75,
+            404.38,
+            1189.62,
+            425.62
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5313,
+          "type": "rectangle",
+          "frame": 48,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1198.0,
+            400.0,
+            1217.0,
+            422.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5314,
+          "type": "rectangle",
+          "frame": 49,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1246.0,
+            392.0,
+            1275.0,
+            426.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5315,
+          "type": "rectangle",
+          "frame": 50,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1246.0,
+            392.0,
+            1275.0,
+            426.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "spec_id": 169,
+          "value": "prohibitory"
+        },
+        {
+          "spec_id": 170,
+          "value": "front"
+        },
+        {
+          "spec_id": 171,
+          "value": "false"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 165,
+      "label_id": 195,
+      "frame": 48,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5316,
+          "type": "rectangle",
+          "frame": 48,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1200.0,
+            423.0,
+            1219.0,
+            447.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5317,
+          "type": "rectangle",
+          "frame": 49,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1250.0,
+            429.0,
+            1279.0,
+            464.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5318,
+          "type": "rectangle",
+          "frame": 50,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1250.0,
+            429.0,
+            1279.0,
+            464.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "spec_id": 170,
+          "value": "front"
+        },
+        {
+          "spec_id": 171,
+          "value": "true"
+        },
+        {
+          "spec_id": 169,
+          "value": "prohibitory"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 166,
+      "label_id": 195,
+      "frame": 48,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5319,
+          "type": "rectangle",
+          "frame": 48,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1051.0,
+            412.0,
+            1066.0,
+            431.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5320,
+          "type": "rectangle",
+          "frame": 49,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1076.0,
+            407.0,
+            1093.0,
+            428.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5321,
+          "type": "rectangle",
+          "frame": 50,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1103.0,
+            402.0,
+            1122.0,
+            425.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5322,
+          "type": "rectangle",
+          "frame": 51,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1135.0,
+            395.0,
+            1155.0,
+            423.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5323,
+          "type": "rectangle",
+          "frame": 52,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1172.0,
+            389.0,
+            1195.0,
+            419.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5324,
+          "type": "rectangle",
+          "frame": 53,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1216.0,
+            381.0,
+            1243.0,
+            414.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5325,
+          "type": "rectangle",
+          "frame": 54,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1216.0,
+            381.0,
+            1243.0,
+            414.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "spec_id": 169,
+          "value": "other"
+        },
+        {
+          "spec_id": 170,
+          "value": "back"
+        },
+        {
+          "spec_id": 171,
+          "value": "false"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 167,
+      "label_id": 195,
+      "frame": 48,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5326,
+          "type": "rectangle",
+          "frame": 48,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1051.0,
+            432.0,
+            1067.0,
+            454.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5327,
+          "type": "rectangle",
+          "frame": 49,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1076.0,
+            429.0,
+            1094.0,
+            451.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5328,
+          "type": "rectangle",
+          "frame": 50,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1103.0,
+            426.0,
+            1123.0,
+            448.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5329,
+          "type": "rectangle",
+          "frame": 51,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1135.0,
+            424.0,
+            1156.0,
+            446.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5330,
+          "type": "rectangle",
+          "frame": 52,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1172.0,
+            420.0,
+            1196.0,
+            442.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5331,
+          "type": "rectangle",
+          "frame": 53,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1216.0,
+            415.0,
+            1244.0,
+            437.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5332,
+          "type": "rectangle",
+          "frame": 54,
+          "occluded": false,
+          "outside": true,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1216.0,
+            415.0,
+            1244.0,
+            437.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "spec_id": 169,
+          "value": "other"
+        },
+        {
+          "spec_id": 170,
+          "value": "back"
+        },
+        {
+          "spec_id": 171,
+          "value": "false"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 168,
+      "label_id": 193,
+      "frame": 60,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5333,
+          "type": "polygon",
+          "frame": 60,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            517.0,
+            160.0,
+            454.0,
+            305.0,
+            381.0,
+            420.0,
+            313.0,
+            450.0,
+            291.0,
+            493.0,
+            290.0,
+            541.0,
+            316.0,
+            709.0,
+            461.0,
+            854.0,
+            623.0,
+            978.0,
+            719.0,
+            978.0,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5334,
+          "type": "polygon",
+          "frame": 61,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            490.75,
+            163.25,
+            439.0,
+            311.25,
+            373.25,
+            423.0,
+            312.0,
+            448.7,
+            291.0,
+            491.7,
+            290.0,
+            538.5,
+            315.5,
+            700.75,
+            447.5,
+            855.5,
+            608.75,
+            988.5,
+            719.0,
+            988.5,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5335,
+          "type": "polygon",
+          "frame": 62,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            464.5,
+            166.5,
+            424.0,
+            317.5,
+            365.5,
+            426.0,
+            311.0,
+            447.4,
+            291.0,
+            490.4,
+            290.0,
+            536.0,
+            315.0,
+            692.5,
+            434.0,
+            857.0,
+            594.5,
+            999.0,
+            719.0,
+            999.0,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5336,
+          "type": "polygon",
+          "frame": 63,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            438.25,
+            169.75,
+            409.0,
+            323.75,
+            357.75,
+            429.0,
+            310.0,
+            446.1,
+            291.0,
+            489.1,
+            290.0,
+            533.5,
+            314.5,
+            684.25,
+            420.5,
+            858.5,
+            580.25,
+            1009.5,
+            719.0,
+            1009.5,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5337,
+          "type": "polygon",
+          "frame": 64,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            412.0,
+            173.0,
+            394.0,
+            330.0,
+            350.0,
+            432.0,
+            309.0,
+            444.8,
+            291.0,
+            487.8,
+            290.0,
+            531.0,
+            314.0,
+            676.0,
+            407.0,
+            860.0,
+            566.0,
+            1020.0,
+            719.0,
+            1020.0,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5338,
+          "type": "polygon",
+          "frame": 65,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            445.0,
+            130.0,
+            447.0,
+            306.0,
+            364.0,
+            426.0,
+            309.0,
+            443.5,
+            291.0,
+            486.5,
+            290.0,
+            526.0,
+            313.0,
+            680.0,
+            414.0,
+            890.0,
+            543.0,
+            1090.0,
+            719.0,
+            1090.0,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5339,
+          "type": "polygon",
+          "frame": 66,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            451.75,
+            136.25,
+            439.0,
+            304.75,
+            360.5,
+            421.0,
+            307.75,
+            442.2,
+            291.0,
+            485.2,
+            290.0,
+            518.25,
+            311.75,
+            653.25,
+            413.25,
+            839.0,
+            543.0,
+            1028.5,
+            719.0,
+            1028.5,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5340,
+          "type": "polygon",
+          "frame": 67,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            458.5,
+            142.5,
+            431.0,
+            303.5,
+            357.0,
+            416.0,
+            306.5,
+            440.9,
+            291.0,
+            483.9,
+            290.0,
+            510.5,
+            310.5,
+            626.5,
+            412.5,
+            788.0,
+            543.0,
+            967.0,
+            719.0,
+            967.0,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5341,
+          "type": "polygon",
+          "frame": 68,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            465.25,
+            148.75,
+            423.0,
+            302.25,
+            353.5,
+            411.0,
+            305.25,
+            439.6,
+            291.0,
+            482.6,
+            290.0,
+            502.75,
+            309.25,
+            599.75,
+            411.75,
+            737.0,
+            543.0,
+            905.5,
+            719.0,
+            905.5,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5342,
+          "type": "polygon",
+          "frame": 69,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            472.0,
+            155.0,
+            415.0,
+            301.0,
+            350.0,
+            406.0,
+            304.0,
+            438.3,
+            291.0,
+            481.3,
+            290.0,
+            495.0,
+            308.0,
+            573.0,
+            411.0,
+            686.0,
+            543.0,
+            844.0,
+            719.0,
+            844.0,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5343,
+          "type": "polygon",
+          "frame": 70,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            471.0,
+            153.2,
+            414.2,
+            298.0,
+            349.0,
+            402.8,
+            302.8,
+            437.0,
+            291.0,
+            480.0,
+            290.0,
+            491.6,
+            306.6,
+            569.6,
+            409.4,
+            684.0,
+            541.0,
+            845.0,
+            719.0,
+            845.0,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5344,
+          "type": "polygon",
+          "frame": 71,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            470.0,
+            151.4,
+            413.4,
+            295.0,
+            348.0,
+            399.6,
+            301.6,
+            435.7,
+            291.0,
+            478.7,
+            290.0,
+            488.2,
+            305.2,
+            566.2,
+            407.8,
+            682.0,
+            539.0,
+            846.0,
+            719.0,
+            846.0,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5345,
+          "type": "polygon",
+          "frame": 72,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            469.0,
+            149.6,
+            412.6,
+            292.0,
+            347.0,
+            396.4,
+            300.4,
+            434.4,
+            291.0,
+            477.4,
+            290.0,
+            484.8,
+            303.8,
+            562.8,
+            406.2,
+            680.0,
+            537.0,
+            847.0,
+            719.0,
+            847.0,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5346,
+          "type": "polygon",
+          "frame": 73,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            468.0,
+            147.8,
+            411.8,
+            289.0,
+            346.0,
+            393.2,
+            299.2,
+            433.1,
+            291.0,
+            476.1,
+            290.0,
+            481.4,
+            302.4,
+            559.4,
+            404.6,
+            678.0,
+            535.0,
+            848.0,
+            719.0,
+            848.0,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5347,
+          "type": "polygon",
+          "frame": 74,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            467.0,
+            146.0,
+            411.0,
+            286.0,
+            345.0,
+            390.0,
+            298.0,
+            431.8,
+            291.0,
+            474.8,
+            290.0,
+            478.0,
+            301.0,
+            556.0,
+            403.0,
+            676.0,
+            533.0,
+            849.0,
+            719.0,
+            849.0,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5348,
+          "type": "polygon",
+          "frame": 75,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            466.6,
+            145.6,
+            409.8,
+            284.6,
+            343.8,
+            387.8,
+            296.8,
+            430.5,
+            291.0,
+            473.5,
+            290.0,
+            475.2,
+            299.8,
+            552.8,
+            401.4,
+            672.8,
+            531.0,
+            846.2,
+            719.0,
+            846.2,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5349,
+          "type": "polygon",
+          "frame": 76,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            466.2,
+            145.2,
+            408.6,
+            283.2,
+            342.6,
+            385.6,
+            295.6,
+            429.2,
+            291.0,
+            472.2,
+            290.0,
+            472.4,
+            298.6,
+            549.6,
+            399.8,
+            669.6,
+            529.0,
+            843.4,
+            719.0,
+            843.4,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5350,
+          "type": "polygon",
+          "frame": 77,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            465.8,
+            144.8,
+            407.4,
+            281.8,
+            341.4,
+            383.4,
+            294.4,
+            427.9,
+            291.0,
+            470.9,
+            290.0,
+            469.6,
+            297.4,
+            546.4,
+            398.2,
+            666.4,
+            527.0,
+            840.6,
+            719.0,
+            840.6,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5351,
+          "type": "polygon",
+          "frame": 78,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            465.4,
+            144.4,
+            406.2,
+            280.4,
+            340.2,
+            381.2,
+            293.2,
+            426.6,
+            291.0,
+            469.6,
+            290.0,
+            466.8,
+            296.2,
+            543.2,
+            396.6,
+            663.2,
+            525.0,
+            837.8,
+            719.0,
+            837.8,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5352,
+          "type": "polygon",
+          "frame": 79,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            465.0,
+            144.0,
+            405.0,
+            279.0,
+            339.0,
+            379.0,
+            292.0,
+            425.3,
+            291.0,
+            468.3,
+            290.0,
+            464.0,
+            295.0,
+            540.0,
+            395.0,
+            660.0,
+            523.0,
+            835.0,
+            719.0,
+            835.0,
+            719.0,
+            0.0,
+            719.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "spec_id": 164,
+          "value": "direct"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 169,
+      "label_id": 196,
+      "frame": 60,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5353,
+          "type": "polyline",
+          "frame": 60,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            352.0,
+            719.0,
+            400.0,
+            582.0,
+            445.0,
+            445.0,
+            469.0,
+            351.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5354,
+          "type": "polyline",
+          "frame": 61,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            349.25,
+            719.0,
+            397.0,
+            579.0,
+            441.5,
+            443.75,
+            467.0,
+            349.25
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5355,
+          "type": "polyline",
+          "frame": 62,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            346.5,
+            719.0,
+            394.0,
+            576.0,
+            438.0,
+            442.5,
+            465.0,
+            347.5
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5356,
+          "type": "polyline",
+          "frame": 63,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            343.75,
+            719.0,
+            391.0,
+            573.0,
+            434.5,
+            441.25,
+            463.0,
+            345.75
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5357,
+          "type": "polyline",
+          "frame": 64,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            341.0,
+            719.0,
+            388.0,
+            570.0,
+            431.0,
+            440.0,
+            461.0,
+            344.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5358,
+          "type": "polyline",
+          "frame": 65,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            338.0,
+            719.0,
+            390.0,
+            565.0,
+            431.0,
+            435.0,
+            459.0,
+            342.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5359,
+          "type": "polyline",
+          "frame": 66,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            315.0,
+            719.0,
+            371.25,
+            563.75,
+            418.75,
+            433.0,
+            453.25,
+            341.25
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5360,
+          "type": "polyline",
+          "frame": 67,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            292.0,
+            719.0,
+            352.5,
+            562.5,
+            406.5,
+            431.0,
+            447.5,
+            340.5
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5361,
+          "type": "polyline",
+          "frame": 68,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            269.0,
+            719.0,
+            333.75,
+            561.25,
+            394.25,
+            429.0,
+            441.75,
+            339.75
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5362,
+          "type": "polyline",
+          "frame": 69,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            246.0,
+            719.0,
+            315.0,
+            560.0,
+            382.0,
+            427.0,
+            436.0,
+            339.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5363,
+          "type": "polyline",
+          "frame": 70,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            242.0,
+            719.0,
+            311.8,
+            559.2,
+            379.0,
+            426.6,
+            432.4,
+            337.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5364,
+          "type": "polyline",
+          "frame": 71,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            238.0,
+            719.0,
+            308.6,
+            558.4,
+            376.0,
+            426.2,
+            428.8,
+            335.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5365,
+          "type": "polyline",
+          "frame": 72,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            234.0,
+            719.0,
+            305.4,
+            557.6,
+            373.0,
+            425.8,
+            425.2,
+            334.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5366,
+          "type": "polyline",
+          "frame": 73,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            230.0,
+            719.0,
+            302.2,
+            556.8,
+            370.0,
+            425.4,
+            421.6,
+            332.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5367,
+          "type": "polyline",
+          "frame": 74,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            226.0,
+            719.0,
+            299.0,
+            556.0,
+            367.0,
+            425.0,
+            418.0,
+            331.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5368,
+          "type": "polyline",
+          "frame": 75,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            224.4,
+            719.0,
+            297.2,
+            555.4,
+            365.2,
+            424.0,
+            415.8,
+            329.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5369,
+          "type": "polyline",
+          "frame": 76,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            222.8,
+            719.0,
+            295.4,
+            554.8,
+            363.4,
+            423.0,
+            413.6,
+            328.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5370,
+          "type": "polyline",
+          "frame": 77,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            221.2,
+            719.0,
+            293.6,
+            554.2,
+            361.6,
+            422.0,
+            411.4,
+            326.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5371,
+          "type": "polyline",
+          "frame": 78,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            219.6,
+            719.0,
+            291.8,
+            553.6,
+            359.8,
+            421.0,
+            409.2,
+            325.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5372,
+          "type": "polyline",
+          "frame": 79,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            218.0,
+            719.0,
+            290.0,
+            553.0,
+            358.0,
+            420.0,
+            407.0,
+            324.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [
+        {
+          "spec_id": 172,
+          "value": "L1"
+        },
+        {
+          "spec_id": 173,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 174,
+          "value": "yellow"
+        },
+        {
+          "spec_id": 175,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 170,
+      "label_id": 197,
+      "frame": 60,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5373,
+          "type": "polyline",
+          "frame": 60,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            517.0,
+            160.0,
+            454.0,
+            305.0,
+            381.0,
+            420.0,
+            313.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5374,
+          "type": "polyline",
+          "frame": 61,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            490.75,
+            163.25,
+            439.0,
+            311.25,
+            373.25,
+            423.0,
+            312.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5375,
+          "type": "polyline",
+          "frame": 62,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            464.5,
+            166.5,
+            424.0,
+            317.5,
+            365.5,
+            426.0,
+            311.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5376,
+          "type": "polyline",
+          "frame": 63,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            438.25,
+            169.75,
+            409.0,
+            323.75,
+            357.75,
+            429.0,
+            310.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5377,
+          "type": "polyline",
+          "frame": 64,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            412.0,
+            173.0,
+            394.0,
+            330.0,
+            350.0,
+            432.0,
+            309.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5378,
+          "type": "polyline",
+          "frame": 65,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            445.0,
+            130.0,
+            447.0,
+            306.0,
+            364.0,
+            426.0,
+            309.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5379,
+          "type": "polyline",
+          "frame": 66,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            451.75,
+            136.25,
+            439.0,
+            304.75,
+            360.5,
+            421.0,
+            307.75
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5380,
+          "type": "polyline",
+          "frame": 67,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            458.5,
+            142.5,
+            431.0,
+            303.5,
+            357.0,
+            416.0,
+            306.5
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5381,
+          "type": "polyline",
+          "frame": 68,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            465.25,
+            148.75,
+            423.0,
+            302.25,
+            353.5,
+            411.0,
+            305.25
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5382,
+          "type": "polyline",
+          "frame": 69,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            472.0,
+            155.0,
+            415.0,
+            301.0,
+            350.0,
+            406.0,
+            304.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5383,
+          "type": "polyline",
+          "frame": 70,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            471.0,
+            153.2,
+            414.2,
+            298.0,
+            349.0,
+            402.8,
+            302.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5384,
+          "type": "polyline",
+          "frame": 71,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            470.0,
+            151.4,
+            413.4,
+            295.0,
+            348.0,
+            399.6,
+            301.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5385,
+          "type": "polyline",
+          "frame": 72,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            469.0,
+            149.6,
+            412.6,
+            292.0,
+            347.0,
+            396.4,
+            300.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5386,
+          "type": "polyline",
+          "frame": 73,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            468.0,
+            147.8,
+            411.8,
+            289.0,
+            346.0,
+            393.2,
+            299.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5387,
+          "type": "polyline",
+          "frame": 74,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            467.0,
+            146.0,
+            411.0,
+            286.0,
+            345.0,
+            390.0,
+            298.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5388,
+          "type": "polyline",
+          "frame": 75,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            466.6,
+            145.6,
+            409.8,
+            284.6,
+            343.8,
+            387.8,
+            296.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5389,
+          "type": "polyline",
+          "frame": 76,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            466.2,
+            145.2,
+            408.6,
+            283.2,
+            342.6,
+            385.6,
+            295.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5390,
+          "type": "polyline",
+          "frame": 77,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            465.8,
+            144.8,
+            407.4,
+            281.8,
+            341.4,
+            383.4,
+            294.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5391,
+          "type": "polyline",
+          "frame": 78,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            465.4,
+            144.4,
+            406.2,
+            280.4,
+            340.2,
+            381.2,
+            293.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5392,
+          "type": "polyline",
+          "frame": 79,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            0.0,
+            465.0,
+            144.0,
+            405.0,
+            279.0,
+            339.0,
+            379.0,
+            292.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "elements": []
+    },
+    {
+      "id": 171,
+      "label_id": 197,
+      "frame": 60,
+      "group": 0,
+      "source": "manual",
+      "shapes": [
+        {
+          "id": 5393,
+          "type": "polyline",
+          "frame": 60,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            978.0,
+            719.0,
+            854.0,
+            623.0,
+            709.0,
+            461.0,
+            541.0,
+            316.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5394,
+          "type": "polyline",
+          "frame": 61,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            988.5,
+            719.0,
+            855.5,
+            608.75,
+            700.75,
+            447.5,
+            538.5,
+            315.5
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5395,
+          "type": "polyline",
+          "frame": 62,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            999.0,
+            719.0,
+            857.0,
+            594.5,
+            692.5,
+            434.0,
+            536.0,
+            315.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5396,
+          "type": "polyline",
+          "frame": 63,
+          "occluded": true,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            1009.5,
+            719.0,
+            858.5,
+            580.25,
+            684.25,
+            420.5,
+            533.5,
+            314.5
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5397,
+          "type": "polyline",
+          "frame": 64,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            531.0,
+            314.0,
+            585.0,
+            349.0,
+            630.0,
+            380.0,
+            676.0,
+            407.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5398,
+          "type": "polyline",
+          "frame": 65,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            526.0,
+            313.0,
+            582.0,
+            351.0,
+            630.0,
+            382.0,
+            680.0,
+            414.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5399,
+          "type": "polyline",
+          "frame": 66,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            518.0,
+            312.0,
+            575.0,
+            350.0,
+            625.0,
+            381.0,
+            669.0,
+            413.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5400,
+          "type": "polyline",
+          "frame": 67,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            967.0,
+            719.0,
+            788.0,
+            543.0,
+            626.5,
+            412.5,
+            510.5,
+            310.5
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5401,
+          "type": "polyline",
+          "frame": 68,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            905.5,
+            719.0,
+            737.0,
+            543.0,
+            599.75,
+            411.75,
+            502.75,
+            309.25
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5402,
+          "type": "polyline",
+          "frame": 69,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            844.0,
+            719.0,
+            686.0,
+            543.0,
+            573.0,
+            411.0,
+            495.0,
+            308.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5403,
+          "type": "polyline",
+          "frame": 70,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            845.0,
+            719.0,
+            684.0,
+            541.0,
+            569.6,
+            409.4,
+            491.6,
+            306.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5404,
+          "type": "polyline",
+          "frame": 71,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            846.0,
+            719.0,
+            682.0,
+            539.0,
+            566.2,
+            407.8,
+            488.2,
+            305.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5405,
+          "type": "polyline",
+          "frame": 72,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            847.0,
+            719.0,
+            680.0,
+            537.0,
+            562.8,
+            406.2,
+            484.8,
+            303.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5406,
+          "type": "polyline",
+          "frame": 73,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            848.0,
+            719.0,
+            678.0,
+            535.0,
+            559.4,
+            404.6,
+            481.4,
+            302.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5407,
+          "type": "polyline",
+          "frame": 74,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            849.0,
+            719.0,
+            676.0,
+            533.0,
+            556.0,
+            403.0,
+            478.0,
+            301.0
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5408,
+          "type": "polyline",
+          "frame": 75,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            846.2,
+            719.0,
+            672.8,
+            531.0,
+            552.8,
+            401.4,
+            475.2,
+            299.8
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5409,
+          "type": "polyline",
+          "frame": 76,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            843.4,
+            719.0,
+            669.6,
+            529.0,
+            549.6,
+            399.8,
+            472.4,
+            298.6
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5410,
+          "type": "polyline",
+          "frame": 77,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            840.6,
+            719.0,
+            666.4,
+            527.0,
+            546.4,
+            398.2,
+            469.6,
+            297.4
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5411,
+          "type": "polyline",
+          "frame": 78,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            837.8,
+            719.0,
+            663.2,
+            525.0,
+            543.2,
+            396.6,
+            466.8,
+            296.2
+          ],
+          "attributes": []
+        },
+        {
+          "id": 5412,
+          "type": "polyline",
+          "frame": 79,
+          "occluded": false,
+          "outside": false,
+          "z_order": 0,
+          "rotation": 0.0,
+          "points": [
+            835.0,
+            719.0,
+            660.0,
+            523.0,
+            540.0,
+            395.0,
+            464.0,
+            295.0
+          ],
+          "attributes": []
+        }
+      ],
+      "attributes": [],
+      "elements": []
+    }
+  ],
+  "intervals": []
+}

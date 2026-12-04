@@ -1,0 +1,305 @@
+{
+  "task_id": 45,
+  "project_id": 17,
+  "cvat_version": "2.74.1",
+  "frame_count": 200,
+  "clip_count": 10,
+  "job_count": 5,
+  "covered_frames": 200,
+  "totals": {
+    "tracks": 67,
+    "shapes": 0,
+    "tags": 0,
+    "track_keyframes": 1180,
+    "outside_keyframes": 52
+  },
+  "classes": {
+    "drivable": {
+      "tracks": 15,
+      "shapes": 0,
+      "instances": 295,
+      "frames": 199
+    },
+    "traffic_light": {
+      "tracks": 2,
+      "shapes": 0,
+      "instances": 29,
+      "frames": 29
+    },
+    "traffic_sign": {
+      "tracks": 19,
+      "shapes": 0,
+      "instances": 234,
+      "frames": 129
+    },
+    "lane": {
+      "tracks": 14,
+      "shapes": 0,
+      "instances": 274,
+      "frames": 134
+    },
+    "road_curb": {
+      "tracks": 16,
+      "shapes": 0,
+      "instances": 288,
+      "frames": 160
+    },
+    "crosswalk": {
+      "tracks": 1,
+      "shapes": 0,
+      "instances": 8,
+      "frames": 8
+    },
+    "stop_line": {
+      "tracks": 0,
+      "shapes": 0,
+      "instances": 0,
+      "frames": 0
+    },
+    "road_arrow": {
+      "tracks": 0,
+      "shapes": 0,
+      "instances": 0,
+      "frames": 0
+    },
+    "road_text": {
+      "tracks": 0,
+      "shapes": 0,
+      "instances": 0,
+      "frames": 0
+    }
+  },
+  "jobs": [
+    {
+      "job_id": 45,
+      "clips": [
+        "c01",
+        "c02"
+      ],
+      "start": 0,
+      "stop": 39,
+      "stage": "annotation",
+      "state": "in progress",
+      "assignee": {
+        "url": "http://localhost/api/users/1",
+        "id": 1,
+        "username": "nguyenkhoa",
+        "first_name": "",
+        "last_name": ""
+      },
+      "tracks": 12,
+      "shapes": 0,
+      "tags": 0,
+      "covered_frames": 40,
+      "instances_by_class": {
+        "drivable": 80,
+        "road_curb": 60,
+        "lane": 60,
+        "traffic_sign": 29
+      }
+    },
+    {
+      "job_id": 46,
+      "clips": [
+        "c03",
+        "c04"
+      ],
+      "start": 40,
+      "stop": 79,
+      "stage": "annotation",
+      "state": "in progress",
+      "assignee": {
+        "url": "http://localhost/api/users/3",
+        "id": 3,
+        "username": "trinhtoant2005@gmail.com",
+        "first_name": "Toàn",
+        "last_name": "Xuân"
+      },
+      "tracks": 15,
+      "shapes": 0,
+      "tags": 0,
+      "covered_frames": 40,
+      "instances_by_class": {
+        "drivable": 40,
+        "lane": 60,
+        "road_curb": 68,
+        "traffic_sign": 49
+      }
+    },
+    {
+      "job_id": 47,
+      "clips": [
+        "c05",
+        "c06"
+      ],
+      "start": 80,
+      "stop": 119,
+      "stage": "annotation",
+      "state": "in progress",
+      "assignee": {
+        "url": "http://localhost/api/users/4",
+        "id": 4,
+        "username": "luonglab20",
+        "first_name": "Luong",
+        "last_name": "Le Duc"
+      },
+      "tracks": 15,
+      "shapes": 0,
+      "tags": 0,
+      "covered_frames": 40,
+      "instances_by_class": {
+        "traffic_sign": 27,
+        "drivable": 60,
+        "road_curb": 76,
+        "lane": 80,
+        "crosswalk": 8,
+        "traffic_light": 20
+      }
+    },
+    {
+      "job_id": 48,
+      "clips": [
+        "c07",
+        "c08"
+      ],
+      "start": 120,
+      "stop": 159,
+      "stage": "annotation",
+      "state": "in progress",
+      "assignee": {
+        "url": "http://localhost/api/users/5",
+        "id": 5,
+        "username": "thangdeptrai",
+        "first_name": "Thắng",
+        "last_name": "Bùi"
+      },
+      "tracks": 13,
+      "shapes": 0,
+      "tags": 0,
+      "covered_frames": 40,
+      "instances_by_class": {
+        "drivable": 75,
+        "traffic_light": 9,
+        "traffic_sign": 109
+      }
+    },
+    {
+      "job_id": 49,
+      "clips": [
+        "c09",
+        "c10"
+      ],
+      "start": 160,
+      "stop": 199,
+      "stage": "annotation",
+      "state": "completed",
+      "assignee": {
+        "url": "http://localhost/api/users/2",
+        "id": 2,
+        "username": "hungpham10122004@gmail.com",
+        "first_name": "Hùng",
+        "last_name": "Văn"
+      },
+      "tracks": 12,
+      "shapes": 0,
+      "tags": 0,
+      "covered_frames": 40,
+      "instances_by_class": {
+        "lane": 74,
+        "road_curb": 84,
+        "drivable": 40,
+        "traffic_sign": 20
+      }
+    }
+  ],
+  "clips": {
+    "c01": {
+      "count": 20,
+      "start": 0,
+      "stop": 19,
+      "dimensions": {
+        "1280x720": 20
+      }
+    },
+    "c02": {
+      "count": 20,
+      "start": 20,
+      "stop": 39,
+      "dimensions": {
+        "1280x720": 20
+      }
+    },
+    "c03": {
+      "count": 20,
+      "start": 40,
+      "stop": 59,
+      "dimensions": {
+        "1280x720": 20
+      }
+    },
+    "c04": {
+      "count": 20,
+      "start": 60,
+      "stop": 79,
+      "dimensions": {
+        "1280x720": 20
+      }
+    },
+    "c05": {
+      "count": 20,
+      "start": 80,
+      "stop": 99,
+      "dimensions": {
+        "1280x720": 20
+      }
+    },
+    "c06": {
+      "count": 20,
+      "start": 100,
+      "stop": 119,
+      "dimensions": {
+        "1280x720": 20
+      }
+    },
+    "c07": {
+      "count": 20,
+      "start": 120,
+      "stop": 139,
+      "dimensions": {
+        "1280x720": 20
+      }
+    },
+    "c08": {
+      "count": 20,
+      "start": 140,
+      "stop": 159,
+      "dimensions": {
+        "1280x720": 20
+      }
+    },
+    "c09": {
+      "count": 20,
+      "start": 160,
+      "stop": 179,
+      "dimensions": {
+        "1280x720": 20
+      }
+    },
+    "c10": {
+      "count": 20,
+      "start": 180,
+      "stop": 199,
+      "dimensions": {
+        "1280x724": 20
+      }
+    }
+  },
+  "structural_anomalies": [],
+  "tracks_spanning_clips": [],
+  "unknown_or_other_attributes": {
+    "traffic_sign:other": 2
+  },
+  "local_input_files": 200,
+  "exact_duplicate_file_groups": 0,
+  "sources_csv_present": false
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Guideline gán nhãn phần tử đường",
+  "version": "v0 - Dự thảo quy ước chung",
+  "date": "04/12/2026",
+  "context": "Project Day20 | Task 45 | 200 frame | 5 job, mỗi job 2 clip",
+  "sections": [
+    {
+      "title": "1. Phạm vi và nguyên tắc",
+      "items": [
+        "Chỉ gán phần tử đường. Không gán xe hoặc người. Phạm vi gán nhãn chung của v0 gồm 4 lớp chính: lane, road_curb, drivable, traffic_sign. Mọi annotator gán đủ các đối tượng đủ bằng chứng thuộc 4 lớp này trên toàn bộ frame được giao; không chỉ gán đối tượng dễ.",
+        "Lý do chọn: drivable thể hiện vùng xe chạy, kể cả cảnh không có vạch rõ; road_curb giúp xác định mép đường; lane cho phép kiểm hình học vạch, che khuất và tính liên tục; traffic_sign cho phép kiểm khung và nhóm biển. Lựa chọn dựa trên 30 ảnh mẫu (frame 1, 10, 20 của mỗi clip), chưa phải thống kê số đối tượng trên toàn bộ 200 frame. Ví dụ tham chiếu: mép đường ở c03/c07, vạch ở c04/c06, biển ở c06/c08/c10; kiểm ảnh gốc khi vẽ.",
+        "5 lớp phụ: crosswalk, traffic_light, stop_line, road_arrow, road_text. V0 chưa đưa các lớp này vào phạm vi gán bắt buộc hoặc mẫu QC của 4 lớp chính. Khi gặp, ghi clip/frame vào edge-case log để đề xuất mở rộng chung; không có thành viên tự gán thêm một mình. Nếu bổ sung vào phạm vi sau khi bắt đầu gán, gửi form và cập nhật guideline/changelog, áp dụng nhất quán cho toàn nhóm.",
+        "Lớp phụ không đồng nghĩa đối tượng ít quan trọng hoặc không tồn tại. Crosswalk và traffic_light có thể được ưu tiên nâng thành lớp chính khi nhóm xác nhận đủ ví dụ rõ, đặc biệt nếu overlap dùng để đo màu đèn/flicker. Không báo cáo kappa màu đèn hay flicker màu đèn khi nhóm chưa thực sự gán traffic_light; các chỉ số không áp dụng phải ghi N/A kèm lý do.",
+        "V0 dùng để gán thử và thống nhất. Quy ước hình học cho stop_line, road_arrow và road_text dưới đây là đề xuất của nhóm, cần đối chiếu Guideline Road v2.0 trước khi chốt; không coi là quy định đã được coach duyệt."
+      ]
+    },
+    {
+      "title": "2. Nhận diện và hình vẽ",
+      "items": [
+        "lane - Polyline theo tim vạch sơn phân làn; một phần tử vật lý là một track. Giữ đúng vị trí, kiểu, màu và loại vạch theo thuộc tính CVAT; vạch đôi hoặc đứt đoạn chưa rõ cách biểu diễn thì ghi edge case.",
+        "road_curb - Polyline bám mép bó vỉa hoặc mép đường xác định được. Không dùng đường bao xe hay bóng đổ làm mép đường; không suy đoán phần mép bị che hoàn toàn.",
+        "crosswalk - Polygon ôm vùng vạch qua đường. Đề xuất v0: một cụm qua đường là một đối tượng, không tách từng sọc sơn; gán phần vùng có bằng chứng quan sát được.",
+        "drivable - Polygon theo vùng xe có thể chạy theo cách hiểu đã chốt của nhóm; không gộp vỉa hè, dải phân cách. Phân biệt direct/alternative theo Road v2.0; ca chưa rõ ghi log, không chọn tùy ý.",
+        "traffic_light - Rectangle ôm cụm đèn, không bao cột. Gán color: red/yellow/green/off/unknown; kiểm type và facing. Đèn bị che hoặc quá nhỏ để đọc màu: unknown, không suy đoán theo các xe.",
+        "traffic_sign - Rectangle sát phần biển, không bao cột. Kiểm group: prohibitory/mandatory/warning/information/supplementary/other, cùng facing. Chỉ chọn nhóm khi nhận diện đủ bằng chứng; other không thay cho trường hợp không đọc được.",
+        "stop_line - Đề xuất v0: polyline theo tim vạch dừng; phân biệt với sọc crosswalk và lane. Không rõ chức năng của vạch thì ghi edge case.",
+        "road_arrow - Đề xuất v0: polygon ôm phần sơn của từng mũi tên trên mặt đường; không gán mũi tên trên biển vào lớp này.",
+        "road_text - Đề xuất v0: polygon ôm từng cụm chữ trên mặt đường. Không gán chữ giờ, GPS, watermark hay chữ trên biển. Chưa tạo thuộc tính nội dung chữ; không tự thêm taxonomy."
+      ]
+    },
+    {
+      "title": "3. Năm quy tắc cho video",
+      "items": [
+        "Giữ ID: cùng vật trong cùng clip giữ một ID. Không gộp hai vật vào cùng track. Khi chuyển từ c01 sang c02 (tương tự ở các job khác), kết thúc track cũ; không nội suy qua ranh giới clip.",
+        "Che khuất: đánh dấu occluded khi vật bị che một phần. Nếu hiện lại và xác định chắc là cùng vật, giữ ID; không chắc thì mở track mới và ghi log. Che hoàn toàn: không vẽ hình suy đoán; chốt cách đặt outside và nối lại track qua ca thử.",
+        "Kết thúc track khi vật rời hình hoặc không còn đủ bằng chứng để theo dõi. Không kéo dài nhãn qua các frame không thấy vật. Khi không thể xác định liên tục, ưu tiên ghi ca khó thay vì nối ID tùy ý.",
+        "Vẽ tại keyframe rồi nội suy nếu giao diện hỗ trợ; kiểm lại đủ 20 frame của từng clip. Thêm keyframe ở chỗ đổi hướng, thay hình hoặc đổi mức che; không mặc định nội suy luôn đúng.",
+        "Thuộc tính chỉ đổi khi thực tế đổi. Màu đèn phải đổi tại frame quan sát thấy chuyển màu; tránh đỏ-xanh-đỏ giả. Kiểm riêng thuộc tính và hình vẽ; pre-label chỉ là gợi ý."
+      ]
+    },
+    {
+      "title": "4. Vùng không gán và ca khó",
+      "items": [
+        "Không gán lên chữ giờ/tốc độ/GPS của camera, watermark, nắp capo, vết bẩn kính hoặc bóng đổ. Vật không đọc rõ: ghi clip + frame + lý do; không ép nhãn để đủ số lượng.",
+        "Log gồm: clip, frame, đối tượng, bằng chứng, cách gán của từng người, loại A (gán sai), B (quy tắc mơ hồ), C (hình quá khó), D (lỗi dữ liệu), hướng xử lý. Mục tiêu ít nhất 5 ca."
+      ]
+    },
+    {
+      "title": "5. Đồng thuận và thay đổi quy tắc",
+      "items": [
+        "Overlap clip: mỗi annotator làm task riêng, không xem bài hoặc trao đổi kết quả trước Task 5. Năm job hiện tại là phần việc riêng, chưa thay thế bản overlap độc lập.",
+        "Mỗi thay đổi guideline gửi form có clip/frame, quy tắc cũ, vấn đề, đề xuất và ảnh hưởng. Tối thiểu 3 form, ít nhất 1 được duyệt theo tiêu chí chấm. Chỉ đưa thay đổi được duyệt vào v1, ghi mã form trong changelog."
+      ]
+    },
+    {
+      "title": "6. Kiểm tra trước khi bàn giao",
+      "items": [
+        "Kiểm lớp, hình, thuộc tính, ID, occluded, thời điểm bắt đầu/kết thúc track; phát hiện đường giật và flicker. Đo v0/v1 trên cùng overlap: F1, độ lệch lane, kappa, ID switch, flicker. Không dùng số liệu chưa đo.",
+        "QC ít nhất 60 nhãn từ clip riêng; kiểm cả nguồn và quy cách. Xét lần lượt: có lỗi nặng thì Rework (riêng QCD-25 thiếu thông tin nguồn thì Hold); lỗi chính >5% thì Rework; còn ca chờ duyệt thì Hold; còn lại Release. Nguồn không được phép phải loại clip theo đề.",
+        "Ảnh dùng trong slide/form/bảng chung phải làm mờ mặt, biển số và che GPS. Export từng clip theo CVAT for video 1.1; nếu export cả task, phải giữ khả năng tách và nhận diện c01-c10, không coi 10 clip là một chuỗi liên tục."
+      ]
+    }
+  ],
+  "source": "Nguồn: Lab_Day_20.html, mục 3, 6, 7; cấu hình nhãn project Day20. Thuộc tính chi tiết và ca chưa chốt đối chiếu Guideline Road v2.0 do lớp cung cấp."
+}

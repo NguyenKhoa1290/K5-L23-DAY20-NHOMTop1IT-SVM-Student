@@ -1,0 +1,229 @@
+{
+  "prediction_image_count": 200,
+  "models": [
+    "SAM 3.1 multiplex image detector"
+  ],
+  "raw_proposals": 2242,
+  "raw_by_class": {
+    "drivable": 260,
+    "lane": 943,
+    "road_curb": 401,
+    "traffic_sign": 277,
+    "road_text": 100,
+    "traffic_light": 31,
+    "stop_line": 76,
+    "road_arrow": 124,
+    "crosswalk": 30
+  },
+  "inference_seconds_sum": 389.75,
+  "receipts": {
+    "job_45.json": {
+      "job_id": 45,
+      "frames": 40,
+      "added": 288,
+      "skipped": 0,
+      "by_label": {
+        "drivable": 38,
+        "lane": 124,
+        "road_curb": 50,
+        "traffic_sign": 69,
+        "road_text": 6,
+        "traffic_light": 1
+      },
+      "source": "auto",
+      "existing_shapes": 0
+    },
+    "job_45_before.json": {
+      "version": 0,
+      "tags": [],
+      "shapes": [],
+      "tracks": [],
+      "intervals": []
+    },
+    "job_45_confidence_filter.json": {
+      "job_id": 45,
+      "removed_unchanged_low_confidence": 7,
+      "preserved_edited": [],
+      "remaining_shapes": 281,
+      "thresholds": {
+        "traffic_light": 0.65,
+        "crosswalk": 0.75,
+        "stop_line": 0.75,
+        "road_arrow": 0.75,
+        "road_text": 0.75
+      }
+    },
+    "job_45_scores.json": {
+      "job_id": 45,
+      "confidence_updated": 281
+    },
+    "job_46.json": {
+      "job_id": 46,
+      "frames": 40,
+      "added": 572,
+      "skipped": 0,
+      "by_label": {
+        "drivable": 57,
+        "lane": 177,
+        "road_curb": 92,
+        "stop_line": 62,
+        "road_arrow": 105,
+        "road_text": 43,
+        "traffic_sign": 36
+      },
+      "source": "auto",
+      "existing_shapes": 0
+    },
+    "job_46_before.json": {
+      "version": 0,
+      "tags": [],
+      "shapes": [],
+      "tracks": [],
+      "intervals": []
+    },
+    "job_46_confidence_filter.json": {
+      "job_id": 46,
+      "removed_unchanged_low_confidence": 210,
+      "preserved_edited": [],
+      "remaining_shapes": 362,
+      "thresholds": {
+        "traffic_light": 0.65,
+        "crosswalk": 0.75,
+        "stop_line": 0.75,
+        "road_arrow": 0.75,
+        "road_text": 0.75
+      }
+    },
+    "job_46_scores.json": {
+      "job_id": 46,
+      "confidence_updated": 362
+    },
+    "job_47.json": {
+      "job_id": 47,
+      "frames": 40,
+      "added": 567,
+      "skipped": 0,
+      "filtered": 81,
+      "min_confidence": {
+        "traffic_light": 0.65,
+        "crosswalk": 0.75,
+        "stop_line": 0.75,
+        "road_arrow": 0.75,
+        "road_text": 0.75
+      },
+      "by_label": {
+        "drivable": 41,
+        "traffic_sign": 22,
+        "road_curb": 92,
+        "lane": 408,
+        "crosswalk": 2,
+        "traffic_light": 2
+      },
+      "source": "auto",
+      "existing_shapes": 0
+    },
+    "job_47_before.json": {
+      "version": 0,
+      "tags": [],
+      "shapes": [],
+      "tracks": [],
+      "intervals": []
+    },
+    "job_48.json": {
+      "job_id": 48,
+      "frames": 40,
+      "added": 400,
+      "skipped": 0,
+      "filtered": 40,
+      "min_confidence": {
+        "traffic_light": 0.65,
+        "crosswalk": 0.75,
+        "stop_line": 0.75,
+        "road_arrow": 0.75,
+        "road_text": 0.75
+      },
+      "by_label": {
+        "drivable": 65,
+        "traffic_sign": 127,
+        "lane": 115,
+        "road_curb": 93
+      },
+      "source": "auto",
+      "existing_shapes": 0
+    },
+    "job_48_before.json": {
+      "version": 0,
+      "tags": [],
+      "shapes": [],
+      "tracks": [],
+      "intervals": []
+    },
+    "job_49.json": {
+      "job_id": 49,
+      "frames": 40,
+      "added": 279,
+      "skipped": 0,
+      "filtered": 15,
+      "min_confidence": {
+        "traffic_light": 0.65,
+        "crosswalk": 0.75,
+        "stop_line": 0.75,
+        "road_arrow": 0.75,
+        "road_text": 0.75
+      },
+      "by_label": {
+        "drivable": 59,
+        "lane": 119,
+        "road_curb": 74,
+        "traffic_sign": 23,
+        "crosswalk": 4
+      },
+      "source": "auto",
+      "existing_shapes": 0
+    },
+    "job_49_before.json": {
+      "version": 0,
+      "tags": [],
+      "shapes": [],
+      "tracks": [],
+      "intervals": []
+    }
+  },
+  "retention_by_job": [
+    {
+      "job_id": 45,
+      "imported_before_postfilter": 288,
+      "removed_by_postfilter": 7,
+      "final_shapes_with_original_id": 0,
+      "final_shapes_same_geometry": 0
+    },
+    {
+      "job_id": 46,
+      "imported_before_postfilter": 572,
+      "removed_by_postfilter": 210,
+      "final_shapes_with_original_id": 0,
+      "final_shapes_same_geometry": 0
+    },
+    {
+      "job_id": 47,
+      "imported_before_postfilter": 567,
+      "removed_by_postfilter": 0,
+      "final_shapes_with_original_id": 0,
+      "final_shapes_same_geometry": 0
+    },
+    {
+      "job_id": 48,
+      "imported_before_postfilter": 400,
+      "removed_by_postfilter": 0,
+      "final_shapes_with_original_id": 0,
+      "final_shapes_same_geometry": 0
+    },
+    {
+      "job_id": 49,
+      "imported_before_postfilter": 279,
+      "removed_by_postfilter": 0,
+      "final_shapes_with_original_id": 0,
+      "final_shapes_same_geometry": 0
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "clip_id": "c01",
+    "video_file": "b20_cs/raw/v01.mp4",
+    "duration_seconds": 6.0,
+    "width": 2560,
+    "height": 1440,
+    "fps_fraction": "60/1",
+    "bytes": 17287881
+  },
+  {
+    "clip_id": "c02",
+    "video_file": "b20_cs/raw/v02.mp4",
+    "duration_seconds": 7.0,
+    "width": 2560,
+    "height": 1440,
+    "fps_fraction": "60/1",
+    "bytes": 14057322
+  },
+  {
+    "clip_id": "c03",
+    "video_file": "b20_cs/raw/v03.mp4",
+    "duration_seconds": 7.0,
+    "width": 2560,
+    "height": 1440,
+    "fps_fraction": "60/1",
+    "bytes": 30834654
+  },
+  {
+    "clip_id": "c04",
+    "video_file": "b20_cs/raw/v04.mp4",
+    "duration_seconds": 7.007,
+    "width": 2560,
+    "height": 1440,
+    "fps_fraction": "30000/1001",
+    "bytes": 16588076
+  },
+  {
+    "clip_id": "c05",
+    "video_file": "b20_cs/raw/v05.mp4",
+    "duration_seconds": 7.007,
+    "width": 1920,
+    "height": 1080,
+    "fps_fraction": "60000/1001",
+    "bytes": 5843424
+  },
+  {
+    "clip_id": "c06",
+    "video_file": "b20_cs/raw/v06.mp4",
+    "duration_seconds": 7.0,
+    "width": 2560,
+    "height": 1440,
+    "fps_fraction": "30/1",
+    "bytes": 8525218
+  },
+  {
+    "clip_id": "c07",
+    "video_file": "b20_cs/raw/v07.mp4",
+    "duration_seconds": 7.0,
+    "width": 2560,
+    "height": 1440,
+    "fps_fraction": "60/1",
+    "bytes": 12229768
+  },
+  {
+    "clip_id": "c08",
+    "video_file": "b20_cs/raw/v08.mp4",
+    "duration_seconds": 7.007,
+    "width": 2560,
+    "height": 1440,
+    "fps_fraction": "60000/1001",
+    "bytes": 13945758
+  },
+  {
+    "clip_id": "c09",
+    "video_file": "b20_cs/raw/v09.mp4",
+    "duration_seconds": 7.0,
+    "width": 2560,
+    "height": 1440,
+    "fps_fraction": "60/1",
+    "bytes": 9551848
+  },
+  {
+    "clip_id": "c10",
+    "video_file": "b20_cs/raw/v10.mp4",
+    "duration_seconds": 7.0,
+    "width": 2546,
+    "height": 1440,
+    "fps_fraction": "60/1",
+    "bytes": 18098857
+  }
+]
