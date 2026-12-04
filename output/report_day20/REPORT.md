@@ -20,7 +20,7 @@ Thư mục raw có 10 tệp MP4, thời lượng thực tế từ 6 đến 7,007
 | --- | --- | --- | --- | --- | --- |---|
 | 45 | c01 - c02 | Nguyễn Đăng Khoa |L2A202603168| 12 | 0 | 40/40 |
 | 46 | c03 - c04 | Trịnh Xuân Toàn |2A202603121| 15 | 0 | 40/40 |
-| 47 | c05 - c06 | Lượng (luonglab20) || 15 | 0 | 40/40 |
+| 47 | c05 - c06 | Lê Đức Lượng | 2A202603137 | 15 | 0 | 40/40 |
 | 48 | c07 - c08 | Bùi Văn Thắng | 2A202603150 | 13 | 0 | 40/40 |
 | 49 | c09 - c10 | Hùng || 12 | 0 | 40/40 |
 
@@ -69,6 +69,16 @@ Tổng cộng **1.128 lượt đối tượng theo frame**. Một track hiện d
 **Ca khó đã ghi:** phân biệt bảng quảng cáo/bảng cửa hàng với biển báo giao thông ở c03; tách hoặc nối track vạch lane ở c04 khi hình bị che hoặc đứt đoạn; không gán xe, người, phản chiếu, mặt kính hoặc chữ quảng cáo. Chi tiết theo [bản ghi ca khó của 2A202603121](2A202603121_cakho.md). [S8]
 
 **Hạn chế:** Job 46 chưa có lần gán độc lập thứ hai trên overlap, nên không suy ra F1, độ đồng thuận, ID switch hoặc flicker cho phần việc của cá nhân. Hai biển quay lưng trong dữ liệu dùng facing=back và group=other do taxonomy chưa có giá trị unknown; chưa coi other là kết luận chắc chắn về loại biển. [S1, S7]
+
+### Trách nhiệm và kết quả của Lê Đức Lượng
+
+**Trách nhiệm:** Lê Đức Lượng (2A202603137, tài khoản `luonglab20`) phụ trách Job 47, gồm 40 frame của clip c05-c06 (frame CVAT 80-119). Cả hai clip đều xuất đủ 20 ảnh kích thước 1280 x 720 px (`teamA_c05_001.jpg`–`020.jpg` và `teamA_c06_001.jpg`–`020.jpg`). [S1, S5, S6]
+
+**Công việc đã thực hiện:** rà toàn bộ 40 frame của hai clip (c05 đường phố ban đêm quay từ xe máy; c06 đường đô thị nhiều làn ban ngày có ô đỗ xe chéo); chuyển 567 đề xuất ảnh rời từ mốc pre-label SAM 3.1 (trong đó có 408 mảnh `lane`) sang 15 track liên tục theo thời gian và 0 ảnh rời; bổ sung 1 track biển báo cấm ở xa tại c05 (Track 156, frame 80-99, `outside` tại 100); cập nhật cờ `occluded=true` cho vạch làn phải Track 154 tại frame 110-119 của c06; giữ nguyên 14 ID và tọa độ đã kiểm ở lượt trước và kết thúc đầy đủ các track c05 tại ranh giới frame 100. Kết quả Job 47 gồm 3 track `drivable`, 4 `lane`, 4 `road_curb`, 2 `traffic_sign`, 1 `traffic_light` và 1 `crosswalk` (271 lượt đối tượng theo frame). [S1, S2, S6]
+
+**Ca khó đã ghi:** đầu xe máy, đồng hồ và gương chiếu hậu (có phản chiếu mặt người) che lớn nửa dưới khung hình ở c05; biển cấm ở xa kích thước 9-15 px khó đọc trong cảnh đêm; sự xuất hiện của hai lớp phụ `crosswalk` và `traffic_light` ngoài 4 lớp chính của guideline v0; biển bị cắt mép trên ảnh (`edge_zone=false`) và bó vỉa trái bị ô tô che kín ở 4 frame đầu c05; phân tách `drivable` giữa `direct`, dải ô đỗ xe chéo `alternative` và làn ngược chiều ở c06; vạch làn bị đuôi xe phía trước và cần gạt mưa che khuất. Chi tiết theo [bản ghi ca khó của 2A202603137](2A202603137_cakho.md). [S9]
+
+**Hạn chế:** Job 47 là phần clip riêng, chưa có lần gán độc lập thứ hai trên overlap, nên chưa đo được F1, Cohen's kappa, ID switch hay flicker riêng cho phần việc cá nhân. Hai track lớp phụ (`crosswalk` Track 147 và `traffic_light` Track 148) cùng quy ước phân tách `drivable` ở dải ô đỗ xe chéo cần nhóm và coach chốt thống nhất khi nâng cấp lên guideline v1. [S1, S4, S6, S9]
 
 ## 5 Kết quả sử dụng pre label
 
@@ -141,4 +151,5 @@ Bộ bàn giao gồm báo cáo Markdown và các tệp bằng chứng trong `dat
 - **S6:** [Nhật ký sửa Job 47 của Lượng](data/job47_review_log.json), [nhãn trước sửa](data/job47_before.json), [nhãn sau sửa](data/job47_after.json).
 - **S7:** [Nhật ký sửa Job 46 của Toàn](data/job46_review_log.json), [nhãn trước sửa](data/job46_before.json), [nhãn sau sửa](data/job46_after.json).
 - **S8:** [Ca khó cá nhân của Trịnh Xuân Toàn - 2A202603121](2A202603121_cakho.md).
+- **S9:** [Ca khó cá nhân của Lê Đức Lượng - 2A202603137](2A202603137_cakho.md).
 - [Danh sách dọn dẹp](data/cleanup_manifest.json).
