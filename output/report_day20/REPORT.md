@@ -18,11 +18,11 @@ Thư mục raw có 10 tệp MP4, thời lượng thực tế từ 6 đến 7,007
 
 | Job | Clip | Người phụ trách |Mã học viên| Track | Ảnh rời | Độ phủ |
 | --- | --- | --- | --- | --- | --- |---|
-| 45 | c01 - c02 | Nguyễn Đăng Khoa |L2A202603168| 12 | 0 | 40/40 |
+| 45 | c01 - c02 | Nguyễn Đăng Khoa |2A202603168| 12 | 0 | 40/40 |
 | 46 | c03 - c04 | Trịnh Xuân Toàn |2A202603121| 15 | 0 | 40/40 |
 | 47 | c05 - c06 | Lê Đức Lượng | 2A202603137 | 15 | 0 | 40/40 |
 | 48 | c07 - c08 | Bùi Văn Thắng | 2A202603150 | 13 | 0 | 40/40 |
-| 49 | c09 - c10 | Hùng || 12 | 0 | 40/40 |
+| 49 | c09 - c10 | Phạm Văn Hùng | 2A202603161 | 12 | 0 | 40/40 |
 
 Project: **Day20** (ID 17). Task: **Day20-b20_cs-200frames-5jobs** (ID 45). Mỗi job có 40 frame, không chồng lấn giữa các job. [S1]
 
