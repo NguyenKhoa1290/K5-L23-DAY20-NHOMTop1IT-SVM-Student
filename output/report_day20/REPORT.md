@@ -19,7 +19,7 @@ Thư mục raw có 10 tệp MP4, thời lượng thực tế từ 6 đến 7,007
 | Job | Clip | Người phụ trách |Mã học viên| Track | Ảnh rời | Độ phủ |
 | --- | --- | --- | --- | --- | --- |---|
 | 45 | c01 - c02 | Nguyễn Đăng Khoa |L2A202603168| 12 | 0 | 40/40 |
-| 46 | c03 - c04 | Toàn || 15 | 0 | 40/40 |
+| 46 | c03 - c04 | Trịnh Xuân Toàn |2A202603121| 15 | 0 | 40/40 |
 | 47 | c05 - c06 | Lượng (luonglab20) || 15 | 0 | 40/40 |
 | 48 | c07 - c08 | Bùi Văn Thắng | 2A202603150 | 13 | 0 | 40/40 |
 | 49 | c09 - c10 | Hùng || 12 | 0 | 40/40 |
@@ -59,6 +59,16 @@ Tổng cộng **1.128 lượt đối tượng theo frame**. Một track hiện d
 **Cả 5 job hiện dùng track, không còn nhãn ảnh rời.** Job 46 đã được thay 362 đề xuất ảnh rời bằng 15 track trên 40 frame c03-c04; chỉnh vùng đường, gộp vạch đứt đoạn và tách các biển thành đối tượng riêng. Giữ bản sao nhãn gốc; không nối track qua ranh giới clip. [S1, S7]
 
 **Job 47:** đã rà 40 frame c05-c06; thêm 1 track biển cấm ở frame 80-99, outside tại 100; sửa occluded của lane ID 154 tại 110-119. Job có 15 track, giữ 14 ID và tọa độ cũ. **Job 46:** có 2 drivable, 3 lane, 4 road_curb và 6 traffic_sign. [S6, S7]
+
+### Trách nhiệm và kết quả của Trịnh Xuân Toàn
+
+**Trách nhiệm:** Trịnh Xuân Toàn phụ trách Job 46, gồm 40 frame của clip c03-c04 (frame CVAT 40-79). Hai clip đều xuất ở 1280 px chiều rộng; c03 có 20 ảnh 1280 x 720 px, c04 cũng có 20 ảnh 1280 x 720 px. [S5, S7]
+
+**Công việc đã thực hiện:** rà toàn bộ 40 frame; thay 362 đề xuất ảnh rời của mốc pre-label bằng 15 track thủ công; sửa vùng đường để tránh lề, mặt storefront và các biển quảng cáo; theo dõi lane và road_curb, đồng thời tách các traffic_sign thành đối tượng riêng; giữ track không chồng clip và kiểm thuộc tính facing, occluded, outside. Kết quả Job 46 gồm 2 track drivable, 3 lane, 4 road_curb và 6 traffic_sign. [S1, S7]
+
+**Ca khó đã ghi:** phân biệt bảng quảng cáo/bảng cửa hàng với biển báo giao thông ở c03; tách hoặc nối track vạch lane ở c04 khi hình bị che hoặc đứt đoạn; không gán xe, người, phản chiếu, mặt kính hoặc chữ quảng cáo. Chi tiết theo [bản ghi ca khó của 2A202603121](2A202603121_cakho.md). [S8]
+
+**Hạn chế:** Job 46 chưa có lần gán độc lập thứ hai trên overlap, nên không suy ra F1, độ đồng thuận, ID switch hoặc flicker cho phần việc của cá nhân. Hai biển quay lưng trong dữ liệu dùng facing=back và group=other do taxonomy chưa có giá trị unknown; chưa coi other là kết luận chắc chắn về loại biển. [S1, S7]
 
 ## 5 Kết quả sử dụng pre label
 
@@ -130,4 +140,5 @@ Bộ bàn giao gồm báo cáo Markdown và các tệp bằng chứng trong `dat
 - **S5:** [Thông tin video đầu vào](data/media_inventory.json), [bản CSV](data/media_inventory.csv).
 - **S6:** [Nhật ký sửa Job 47 của Lượng](data/job47_review_log.json), [nhãn trước sửa](data/job47_before.json), [nhãn sau sửa](data/job47_after.json).
 - **S7:** [Nhật ký sửa Job 46 của Toàn](data/job46_review_log.json), [nhãn trước sửa](data/job46_before.json), [nhãn sau sửa](data/job46_after.json).
+- **S8:** [Ca khó cá nhân của Trịnh Xuân Toàn - 2A202603121](2A202603121_cakho.md).
 - [Danh sách dọn dẹp](data/cleanup_manifest.json).
